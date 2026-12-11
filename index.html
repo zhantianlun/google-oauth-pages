@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Road to Area 51 Wiki Tools — Google OAuth Application</title>
+<style>
+:root{--bg:#0f172a;--card:#1e293b;--fg:#e2e8f0;--muted:#94a3b8;--accent:#38bdf8;--border:#334155}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg);line-height:1.7;padding:2rem 1rem}
+main{max-width:56rem;margin:0 auto}
+h1{font-size:1.9rem;margin-bottom:.4rem}
+h2{font-size:1.3rem;margin:2rem 0 .8rem;color:var(--accent)}
+p{margin:.6rem 0}
+.tag{display:inline-block;background:#0891b2;color:#fff;border-radius:999px;padding:.15rem .8rem;font-size:.8rem;letter-spacing:.05em;margin-bottom:1rem}
+.card{background:var(--card);border:1px solid var(--border);border-radius:.8rem;padding:1.2rem 1.5rem;margin:1rem 0}
+ul{list-style:none;padding:0}
+li{background:var(--card);border:1px solid var(--border);border-radius:.5rem;padding:.6rem 1rem;margin:.4rem 0}
+code{background:#0b1120;border:1px solid var(--border);border-radius:.3rem;padding:.1rem .45rem;font-size:.9em}
+a{color:var(--accent)}
+footer{margin-top:3rem;color:var(--muted);font-size:.9rem;border-top:1px solid var(--border);padding-top:1rem}
+</style>
+</head>
+<body>
+<main>
+<span class="tag">Personal Automation · Google OAuth Client</span>
+<h1>Road to Area 51 Wiki Tools</h1>
+<p>A single-user automation toolkit that powers my personal fan-site workflow for the Roblox game <strong>Road to Area 51</strong>. This Google OAuth client exists solely so that <strong>I can authorize access to my own Google account data</strong> for private, non-commercial automation tasks.</p>
+
+<h2>What this application does</h2>
+<p>After I grant authorization through Google's consent screen, the application calls Google APIs against <strong>my own account only</strong> to automate routine website-maintenance steps: verifying site ownership, submitting updated URLs for indexing, and pulling lightweight analytics snapshots that guide which guide pages to refresh.</p>
+<p>It runs on my own server, is triggered only by me, and never acts on any other user's data.</p>
+
+<h2>Google API scopes requested</h2>
+<ul>
+  <li><code>gmail.readonly</code> — read my own Gmail messages (verification notices)</li>
+  <li><code>analytics.readonly</code> — read my own Google Analytics 4 property data</li>
+  <li><code>webmasters.readonly</code> (Search Console) — read my own site performance data</li>
+  <li><code>siteverification</code> — manage site-verification records for my own domains</li>
+  <li><code>indexing</code> — request indexing updates for my own site URLs</li>
+</ul>
+
+<h2>Principles</h2>
+<div class="card">
+  <p><strong>Authorization-gated.</strong> No Google API call is made without my own explicit OAuth consent.</p>
+  <p><strong>Single-user.</strong> The client is registered for personal, non-commercial automation of one account — mine.</p>
+  <p><strong>No redistribution.</strong> Data retrieved from Google is used only inside this private workflow.</p>
+</div>
+
+<h2>Privacy</h2>
+<p>See the full <a href="privacy.html">Privacy Policy</a> — short version: data is accessed only under my own explicit authorization, used only for personal automation, and never collected, stored, or shared with third parties. Authorization can be revoked at any time from my Google account.</p>
+
+<footer>
+  <p>Related site: <a href="https://zhantianlun.github.io/google-oauth-pages/privacy.html">Privacy Policy</a></p>
+  <p>Road to Area 51 Wiki Tools · Personal automation project</p>
+</footer>
+</main>
+</body>
+</html>
